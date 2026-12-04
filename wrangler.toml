@@ -1,6 +1,6 @@
 # Deployボタン用の設定。name と database_name は設置ごとに表示される初期値で、買い手が変更する必要はない。
 name = "my-own-ai"
-main = "worker.js"
+main = "dashboard-worker.mjs"
 compatibility_date = "2026-11-01"
 
 [[d1_databases]]
